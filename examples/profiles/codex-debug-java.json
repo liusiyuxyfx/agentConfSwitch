@@ -1,0 +1,25 @@
+{
+  "name": "debug-java",
+  "agent": "codex",
+  "description": "Debug Java services with an isolated Codex home.",
+  "env": {
+    "NO_PROXY": "*"
+  },
+  "codex": {
+    "command": [
+      "codex"
+    ],
+    "agentsMd": "# Debug Java\n\nFocus on evidence-first debugging. Prefer narrow reproduction, exact commands, and scoped tests.\n",
+    "hooks": {
+      "hooks": {}
+    },
+    "config": {
+      "sandbox_mode": "workspace-write",
+      "approval_policy": "on-request",
+      "features": {
+        "hooks": true
+      }
+    },
+    "args": []
+  }
+}

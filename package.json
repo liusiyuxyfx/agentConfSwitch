@@ -1,0 +1,20 @@
+{
+  "name": "agent-conf-switch",
+  "version": "0.1.0",
+  "description": "Launch Codex and Claude Code with isolated task-specific configuration homes.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "acs": "bin/acs.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/liusiyuxyfx/agentConfSwitch.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

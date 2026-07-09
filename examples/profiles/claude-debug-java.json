@@ -1,0 +1,24 @@
+{
+  "name": "debug-java",
+  "agent": "claude",
+  "description": "Debug Java services with an isolated Claude Code home.",
+  "env": {
+    "NO_PROXY": "*"
+  },
+  "claude": {
+    "bare": false,
+    "command": [
+      "claude"
+    ],
+    "claudeMd": "# Debug Java\n\nFocus on evidence-first debugging. Prefer narrow reproduction, exact commands, and scoped tests.\n",
+    "settings": {
+      "hooks": {},
+      "enabledPlugins": {}
+    },
+    "mcpConfig": {
+      "mcpServers": {}
+    },
+    "pluginDirs": [],
+    "args": []
+  }
+}
